@@ -99,3 +99,53 @@ Please choose one of the following actions for this file:
  Yes: Open the recovery file. 
  No: Discard the recovery file.
  Cancel: Leave the recovery file on disk ( this prompt will reappear during the next application start) .
+The project 'Project74' has been edited and/or solved. Do you want to save the changes?
+-- Message Window --
+      *Global - Messages
+        [warning] Electronics Desktop has found a recovery file for an unsaved project : Project27.aedt.auto Please choose one of the following actions for this file:   Yes: Open the recovery file.   No: Discard the recovery file.  Cancel: Leave the recovery file on disk ( this prompt will reappear during the next application start) .
+        [info] gRPC server started on port 50051 of local host. Only connections from the local host initiated by the same user are permitted. 
+        [info] OpenGL Version: 4.6.0 NVIDIA 610.88
+        [info] The project 'Project74' has been edited and/or solved. Do you want to save the changes?
+      Bluetooth_Sentinel_icepak (C:/Users/Sultan/AppData/Local/Temp/claude/C--Users-Sultan-Desktop-projects-Dev-Projects-thermal-similation/1a28f4af-463b-4857-816d-209964a98811/scratchpad/sol/)
+        Icepak (SteadyState)
+          [info] Name PCB_008_Bottom Solder_BBox contains invalid characters. It has been renamed to PCB_008_BottomSolder_BBox. (01:35:41 PM  Nov 05, 2026)
+          [info] Name PCB_000_Top Solder_BBox contains invalid characters. It has been renamed to PCB_000_TopSolder_BBox. (01:35:41 PM  Nov 05, 2026)
+          [info] Name PCB_001_Top Layer_BBox contains invalid characters. It has been renamed to PCB_001_TopLayer_BBox. (01:35:41 PM  Nov 05, 2026)
+          [info] Name PCB_002_Dielectric 1_BBox contains invalid characters. It has been renamed to PCB_002_Dielectric1_BBox. (01:35:41 PM  Nov 05, 2026)
+          [info] Name PCB_003_Mid-Layer 1_BBox contains invalid characters. It has been renamed to PCB_003_MidLayer1_BBox. (01:35:41 PM  Nov 05, 2026)
+          [info] Name PCB_004_Dielectric 2_BBox contains invalid characters. It has been renamed to PCB_004_Dielectric2_BBox. (01:35:41 PM  Nov 05, 2026)
+          [info] Name PCB_005_Mid-Layer 2_BBox contains invalid characters. It has been renamed to PCB_005_MidLayer2_BBox. (01:35:41 PM  Nov 05, 2026)
+          [info] Name PCB_006_Dielectric 3_BBox contains invalid characters. It has been renamed to PCB_006_Dielectric3_BBox. (01:35:41 PM  Nov 05, 2026)
+          [info] Name PCB_007_Bottom Layer_BBox contains invalid characters. It has been renamed to PCB_007_BottomLayer_BBox. (01:35:41 PM  Nov 05, 2026)
+          [warning] 'Solve inside' for object 'SOL_Spreader_Top' is set, due to material assignment change. (01:35:58 PM  Nov 05, 2026)
+          [warning] 'Surface material' for object 'SOL_Spreader_Top' is set to default due to object material type change. (01:35:58 PM  Nov 05, 2026)
+          [warning] Boundary 'Open_air': Boundary lost its assignment due to geometry modifications and has been deleted. (01:36:49 PM  Nov 05, 2026)
+          [info] Validation warning: Skipped entity checks. (01:37:04 PM  Nov 05, 2026)
+          [info] Normal completion of simulation on server: Local Machine. (01:48:38 PM  Nov 05, 2026)
+        [warning] C:/Users/Sultan/AppData/Local/Temp/claude/C--Users-Sultan-Desktop-projects-Dev-Projects-thermal-similation/1a28f4af-463b-4857-816d-209964a98811/scratchpad/sol/Bluetooth_Sentinel_icepak.aedb/ already exists. It is backed up to C:/Users/Sultan/AppData/Local/Temp/claude/C--Users-Sultan-Desktop-projects-Dev-Projects-thermal-similation/1a28f4af-463b-4857-816d-209964a98811/scratchpad/sol/Bluetooth_Sentinel_icepak.aedb.bak/. (01:35:43 PM  Nov 05, 2026)
+      SL1 Xilinx Spartan-IIE PQ208 Rev1.02_icepak (C:/Users/Sultan/Desktop/projects/Dev Projects/thermal_similation/ansys/example/spartan_iie/)
+        Icepak (SteadyState)
+          [warning] Icepak: Solutions have been invalidated. (02:04:44 PM  Nov 03, 2026)
+          [info] Validation warning: Skipped entity checks. (02:04:53 PM  Nov 03, 2026)
+          [info] Normal completion of simulation on server: Local Machine. (02:08:23 PM  Nov 03, 2026)
+          [info] Normal completion of simulation on server: Local Machine. (02:09:48 PM  Nov 03, 2026)
+          [error] Script macro error: Command is read only. (02:10:13 PM  Nov 03, 2026)
+          [error] Script macro error: Command is read only. (02:10:13 PM  Nov 03, 2026)
+          [warning] Icepak: Solutions have been invalidated. Undo to recover. (02:10:13 PM  Nov 03, 2026)
+          [error] Script macro error: Command is read only. (02:10:14 PM  Nov 03, 2026)
+          [info] Validation warning: Skipped entity checks. (02:10:26 PM  Nov 03, 2026)
+          [info] Normal completion of simulation on server: Local Machine. (02:13:56 PM  Nov 03, 2026)
+          [warning] Icepak: Solutions have been invalidated. Undo to recover. (02:14:19 PM  Nov 03, 2026)
+          [error] Script macro error: Command is read only. (02:14:27 PM  Nov 03, 2026)
+          [info] Validation warning: Skipped entity checks. (02:14:40 PM  Nov 03, 2026)
+          [info] Normal completion of simulation on server: Local Machine. (02:18:07 PM  Nov 03, 2026)
+          [warning] Icepak: Solutions have been invalidated. Undo to recover. (02:18:27 PM  Nov 03, 2026)
+          [error] Body could not be created for part Mesh_U3_SubRegion because of invalid parameters of this part or some of its parent part/coordinate system. (02:18:35 PM  Nov 03, 2026)
+          [warning] T_U3: Monitor lost its assignment due to geometry modifications and has been deleted. (02:18:35 PM  Nov 03, 2026)
+          [error] Body could not be created for part Mesh_U3_SubRegion because of invalid parameters of this part or some of its parent part/coordinate system. (02:18:36 PM  Nov 03, 2026)
+          [error] Body could not be created for part Mesh_U3_SubRegion because of invalid parameters of this part or some of its parent part/coordinate system. (02:21:21 PM  Nov 03, 2026)
+          [error] Body could not be created for part SubRegion because of invalid parameters of this part or some of its parent part/coordinate system. (02:21:21 PM  Nov 03, 2026)
+          [error] Body could not be created for part Mesh_U3_SubRegion because of invalid parameters of this part or some of its parent part/coordinate system. (02:21:22 PM  Nov 03, 2026)
+          [error] Body could not be created for part SubRegion because of invalid parameters of this part or some of its parent part/coordinate system. (02:21:22 PM  Nov 03, 2026)
+-- Message Window --
+Stopping Batch Run: 9:11:57 PM  Nov 05, 2026

@@ -54,14 +54,14 @@ that clears them by 0.5 mm), ticked parts with no STEP body, and typed heights o
 It saves all of it in `study.json` `solution`, with `forSolidWorks`: the plates in the board STEP's frame.
 
 In SolidWorks (PCB Thermal tab, after **Update Macros** and `SetupToolbar.cmd` once):
-- **Build Solution** (`macros\BuildSolution.bas`, the work in `BuildSpreader.bas` `RunAnsys`): pick `study.json` of the
+- **Build Solution** (`..\archive\macros\BuildSolution.bas`, the work in `BuildSpreader.bas` `RunAnsys`): pick `study.json` of the
   board folder. It opens the board STEP and saves it as `solidworks\<board>_solution.sldasm` in the board folder (first run
   only), then makes `Spreader_Top` / `Spreader_Bottom` (an `Outline` sketch of the page's rectangle on the Front Plane,
   the plate, `Ped_<RefDes>` pedestals; faces named Top, Underside, `Contact_<RefDes>`) and one `TIM_<RefDes>` part per
   ticked part. Run it again after a change on the page: the plate moves, pedestals and TIMs follow, and the Outline sketch
   and every feature you added (holes, cuts, fillets) stay. It writes `solution_cad.json` `build`.
 - Finish the plates: mounting holes, shape, cuts around parts in the way. Only move a plate, never turn it.
-- **Send Solution** (`macros\SendSolution.bas`) changes no CAD file. It writes each plate as `solution_<side>.step`
+- **Send Solution** (`..\archive\macros\SendSolution.bas`) changes no CAD file. It writes each plate as `solution_<side>.step`
   (part frame, with `offsetMm`) and `solution_cad.json` `sentAt`, `plates[]` (volume, area of all faces, box, underside
   and top Z, thickness, area of the Top, Underside and `Contact_<RefDes>` faces) and `tims[]` (RefDes, side, box).
 
@@ -117,7 +117,7 @@ time made one of them hang. The page's own jobs never overlap, and a hung job is
 | `run.ps1` | Runs a script with Ansys' Python and `ansys\.venv` packages (the venv launcher itself is broken) |
 | `start.bat` | Starts AEDT (gRPC port 50051) if it is not running, then `serve.py`. If the page already runs, it just opens it |
 | `make_offline.ps1` | Writes `dist\pcb-thermal` (+ zip) to install on a PC without internet |
-| `..\macros\BuildSolution.bas`, `SendSolution.bas` | SolidWorks side of the thermal solution (above). Need `PTCommon`, `PTJson` and `BuildSpreader` in `PCBThermal.swp` |
+| `..\archive\macros\BuildSolution.bas`, `SendSolution.bas` | SolidWorks side of the thermal solution (above). Need `PTCommon`, `PTJson` and `BuildSpreader` in `PCBThermal.swp` |
 
 Folder contents: `<board>.aedb` (you), `board.json`, `study.json` (page), `state.json`, `checks.json`, `<board>_icepak.aedt`,
 `results.json` (Solve), `meshcheck.json` (Check the mesh), `built.json` (when and with which PCB mapping Build ran),

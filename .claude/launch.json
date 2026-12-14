@@ -49,6 +49,34 @@
       "autoPort": false
     },
     {
+      "name": "ansys-sol",
+      "runtimeExecutable": "pwsh",
+      "runtimeArgs": [
+        "-NoProfile",
+        "-File",
+        "C:/Users/Sultan/Desktop/projects/Dev Projects/thermal_similation/ansys/run.ps1",
+        "serve.py",
+        "C:/Users/Sultan/AppData/Local/Temp/claude/C--Users-Sultan-Desktop-projects-Dev-Projects-thermal-similation/1a28f4af-463b-4857-816d-209964a98811/scratchpad/sol",
+        "8772"
+      ],
+      "port": 8772,
+      "autoPort": false
+    },
+    {
+      "name": "ansys-case",
+      "runtimeExecutable": "pwsh",
+      "runtimeArgs": [
+        "-NoProfile",
+        "-File",
+        "C:/Users/Sultan/Desktop/projects/Dev Projects/thermal_similation/ansys/run.ps1",
+        "serve.py",
+        "C:/Users/Sultan/AppData/Local/Temp/claude/438c8e81d74b6ff4/389848ed-bb47-4cd7-98ff-7dc6515b6726/scratchpad/bt",
+        "8774"
+      ],
+      "port": 8774,
+      "autoPort": false
+    },
+    {
       "name": "ansys-hot",
       "runtimeExecutable": "pwsh",
       "runtimeArgs": [
